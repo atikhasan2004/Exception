@@ -1,0 +1,14 @@
+E:\VS code\Exception\obj\Debug\net9.0\Exception.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS code\Exception\obj\Debug\net9.0\Exception.AssemblyInfoInputs.cache
+E:\VS code\Exception\obj\Debug\net9.0\Exception.AssemblyInfo.cs
+E:\VS code\Exception\obj\Debug\net9.0\Exception.csproj.CoreCompileInputs.cache
+E:\VS code\Exception\bin\Debug\net9.0\Exception.exe
+E:\VS code\Exception\bin\Debug\net9.0\Exception.deps.json
+E:\VS code\Exception\bin\Debug\net9.0\Exception.runtimeconfig.json
+E:\VS code\Exception\bin\Debug\net9.0\Exception.dll
+E:\VS code\Exception\bin\Debug\net9.0\Exception.pdb
+E:\VS code\Exception\obj\Debug\net9.0\Exception.dll
+E:\VS code\Exception\obj\Debug\net9.0\refint\Exception.dll
+E:\VS code\Exception\obj\Debug\net9.0\Exception.pdb
+E:\VS code\Exception\obj\Debug\net9.0\Exception.genruntimeconfig.cache
+E:\VS code\Exception\obj\Debug\net9.0\ref\Exception.dll
